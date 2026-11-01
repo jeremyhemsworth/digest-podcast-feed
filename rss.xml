@@ -21,11 +21,21 @@
     <copyright>© 2026 Jeremy Hemsworth</copyright>
     <managingEditor>jeremy.hemsworth@gmail.com (Jeremy Hemsworth)</managingEditor>
     <webMaster>jeremy.hemsworth@gmail.com (Jeremy Hemsworth)</webMaster>
-    <lastBuildDate>Wed, 28 Oct 2026 13:18:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 01 Nov 2026 14:22:13 +0000</lastBuildDate>
     <itunes:email>jeremy.hemsworth@gmail.com</itunes:email>
     <itunes:summary>Weekly digest of the best insights from newsletters and podcasts — AI-generated audio summary covering signal, contrarian takes, and tactical takeaways.</itunes:summary>
     <itunes:subtitle>Signal, contrarian takes, and tactical takeaways from the week's newsletters and podcasts.</itunes:subtitle>
         <item>
+      <title>Oct 28–Nov 1 | AI search sends no traffic · 600 ads a month · Tokens beat tasks</title>
+      <link>https://jeremysdigest.com/episodes/digest-2026-11-01.mp3</link>
+      <description>AI search is cutting off traffic, Wispr Flow's 600 creator ads a month, why buyers chose token pricing, and David Tisch calling the lean startup a fake.</description>
+      <pubDate>Sun, 01 Nov 2026 14:22:13 +0000</pubDate>
+      <guid isPermaLink="true">https://jeremysdigest.com/episodes/digest-2026-11-01.mp3</guid>
+      <enclosure url="https://jeremysdigest.com/episodes/digest-2026-11-01.mp3" length="6228053" type="audio/mpeg"/>
+      <itunes:duration>6:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Oct 25–28 | Claude is 0.1% of spend · B2B creators sold out · 1,000 interns</title>
       <link>https://jeremysdigest.com/episodes/digest-2026-10-28.mp3</link>
       <description>Anthropic's S-1 says enterprise AI has barely started. B2B creators are sold out. Cloudflare replaced three teams with one tool, and viral clips don't grow the show.</description>
