@@ -21,11 +21,21 @@
     <copyright>© 2026 Jeremy Hemsworth</copyright>
     <managingEditor>jeremy.hemsworth@gmail.com (Jeremy Hemsworth)</managingEditor>
     <webMaster>jeremy.hemsworth@gmail.com (Jeremy Hemsworth)</webMaster>
-    <lastBuildDate>Sat, 14 Nov 2026 18:04:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 14:15:27 +0000</lastBuildDate>
     <itunes:email>jeremy.hemsworth@gmail.com</itunes:email>
     <itunes:summary>Weekly digest of the best insights from newsletters and podcasts — AI-generated audio summary covering signal, contrarian takes, and tactical takeaways.</itunes:summary>
     <itunes:subtitle>Signal, contrarian takes, and tactical takeaways from the week's newsletters and podcasts.</itunes:subtitle>
-            <item>
+                <item>
+      <title>Nov 9–15 | Guarantee their best year · Muse vs. Signal · Judgment is the gap</title>
+      <link>https://jeremysdigest.com/episodes/digest-2026-11-15.mp3</link>
+      <description>Michael Rubin's card-licensing play, Meredith Whittaker's case against consumer agents, and Ethan Mollick on why AI's missing piece is judgment.</description>
+      <pubDate>Sun, 15 Nov 2026 14:15:27 +0000</pubDate>
+      <guid isPermaLink="true">https://jeremysdigest.com/episodes/digest-2026-11-15.mp3</guid>
+      <enclosure url="https://jeremysdigest.com/episodes/digest-2026-11-15.mp3" length="6161180" type="audio/mpeg"/>
+      <itunes:duration>6:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Nov 4–14 | Stop fighting the agents · PM jobs rebound · Creators win AEO</title>
       <link>https://jeremysdigest.com/episodes/digest-2026-11-14.mp3</link>
       <description>Figma, Sweetgreen and Walmart plug into agents instead of fighting them. PM openings hit a four-year high. Creators drive AI search. Plus: why incident.io bans AI for new hires.</description>
