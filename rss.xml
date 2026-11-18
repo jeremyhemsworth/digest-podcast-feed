@@ -21,11 +21,21 @@
     <copyright>© 2026 Jeremy Hemsworth</copyright>
     <managingEditor>jeremy.hemsworth@gmail.com (Jeremy Hemsworth)</managingEditor>
     <webMaster>jeremy.hemsworth@gmail.com (Jeremy Hemsworth)</webMaster>
-    <lastBuildDate>Sun, 15 Nov 2026 14:15:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 14:18:10 +0000</lastBuildDate>
     <itunes:email>jeremy.hemsworth@gmail.com</itunes:email>
     <itunes:summary>Weekly digest of the best insights from newsletters and podcasts — AI-generated audio summary covering signal, contrarian takes, and tactical takeaways.</itunes:summary>
     <itunes:subtitle>Signal, contrarian takes, and tactical takeaways from the week's newsletters and podcasts.</itunes:subtitle>
-                <item>
+                    <item>
+      <title>Nov 15–18 | Free trials are over · The AI buyer diamond · Coinbase brain</title>
+      <link>https://jeremysdigest.com/episodes/digest-2026-11-18.mp3</link>
+      <description>Free trials are over for AI products, AI search is shaped like a diamond, Brian Armstrong's nightly Coinbase brain, and why token use is soaring while revenue stays flat.</description>
+      <pubDate>Wed, 18 Nov 2026 14:18:10 +0000</pubDate>
+      <guid isPermaLink="true">https://jeremysdigest.com/episodes/digest-2026-11-18.mp3</guid>
+      <enclosure url="https://jeremysdigest.com/episodes/digest-2026-11-18.mp3" length="7594362" type="audio/mpeg"/>
+      <itunes:duration>7:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Nov 9–15 | Guarantee their best year · Muse vs. Signal · Judgment is the gap</title>
       <link>https://jeremysdigest.com/episodes/digest-2026-11-15.mp3</link>
       <description>Michael Rubin's card-licensing play, Meredith Whittaker's case against consumer agents, and Ethan Mollick on why AI's missing piece is judgment.</description>
