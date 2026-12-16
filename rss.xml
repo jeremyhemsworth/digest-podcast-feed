@@ -21,11 +21,21 @@
     <copyright>© 2026 Jeremy Hemsworth</copyright>
     <managingEditor>jeremy.hemsworth@gmail.com (Jeremy Hemsworth)</managingEditor>
     <webMaster>jeremy.hemsworth@gmail.com (Jeremy Hemsworth)</webMaster>
-    <lastBuildDate>Sun, 13 Dec 2026 14:17:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:18:24 +0000</lastBuildDate>
     <itunes:email>jeremy.hemsworth@gmail.com</itunes:email>
     <itunes:summary>Weekly digest of the best insights from newsletters and podcasts — AI-generated audio summary covering signal, contrarian takes, and tactical takeaways.</itunes:summary>
     <itunes:subtitle>Signal, contrarian takes, and tactical takeaways from the week's newsletters and podcasts.</itunes:subtitle>
                         <item>
+      <title>Dec 13–16 | AI lifted output, not pipeline · $200B idle chips · Say automation</title>
+      <link>https://jeremysdigest.com/episodes/digest-2026-12-16.mp3</link>
+      <description>AI raised GTM output but not pipeline. $200B of chips wait in warehouses, OpenRouter's three inference tiers, and why Brex sells automation, not agents.</description>
+      <pubDate>Wed, 16 Dec 2026 14:18:24 +0000</pubDate>
+      <guid isPermaLink="true">https://jeremysdigest.com/episodes/digest-2026-12-16.mp3</guid>
+      <enclosure url="https://jeremysdigest.com/episodes/digest-2026-12-16.mp3" length="6741307" type="audio/mpeg"/>
+      <itunes:duration>7:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dec 9–13 | Renewals no longer mean growth · AI-made creators · Clip army math</title>
       <link>https://jeremysdigest.com/episodes/digest-2026-12-13.mp3</link>
       <description>Agents let a customer renew and still shrink. Brand matters more when the buyer is an agent. Plus YouTube making creator videos itself, the Claude-slop tells, and what a clip army costs.</description>
